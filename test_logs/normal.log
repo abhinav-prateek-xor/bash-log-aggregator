@@ -1,0 +1,13 @@
+
+INFO: Application started
+
+ERROR: Database connection failed
+
+ERROR: Authentication failed
+
+ERROR: Database connection failed
+
+error: this should be ignored
+
+WARNING: Memory usage high
+
